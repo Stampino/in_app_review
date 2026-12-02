@@ -1,3 +1,10 @@
+# [2.1.0]
+
+- Migrate Android to Flutter's built-in Kotlin: the plugin no longer applies the Kotlin Gradle Plugin itself, so it builds with AGP 9 (with `android.builtInKotlin` on or off) and drops out of Flutter's "plugins that apply KGP" warning.
+- Target JVM 17 and compile against Android SDK 36.
+- Update the example app to AGP 9.1.0, Gradle 9.3.1 and the Flutter 3.47 template.
+- Update minimum supported SDK version to Flutter 3.44/Dart 3.12.
+
 # [2.0.12]
 
 - Fix an Android NullPointerException that sometimes occurred when apps were backgrounded.
